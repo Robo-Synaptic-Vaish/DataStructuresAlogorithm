@@ -1,0 +1,19 @@
+
+# Compiled C++ files
+*.exe
+*.out
+*.o
+*.obj
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
